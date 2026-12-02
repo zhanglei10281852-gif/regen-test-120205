@@ -195,6 +195,21 @@
         "cycle": "d1",
         "atBus": "D2"
       }
+    },
+    {
+      "receivedAt": 66,
+      "device": "D1",
+      "type": "resistor",
+      "payload": {
+        "cycle": "dump-7",
+        "from": 32,
+        "to": 48,
+        "consumedKJ": [
+          28,
+          34
+        ],
+        "readingAt": 47
+      }
     }
   ]
 }
