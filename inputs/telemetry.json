@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "receivedAt": 10,
+      "device": "A",
+      "type": "mount",
+      "payload": {
+        "module": "M7",
+        "cycle": "a9",
+        "polarityOk": true
+      }
+    },
+    {
+      "receivedAt": 13,
+      "device": "B",
+      "type": "mount",
+      "payload": {
+        "module": "M8",
+        "cycle": "b2",
+        "polarityOk": true
+      }
+    },
+    {
+      "receivedAt": 14,
+      "device": "C",
+      "type": "mount",
+      "payload": {
+        "module": "M9",
+        "cycle": "c3",
+        "polarityOk": true
+      }
+    },
+    {
+      "receivedAt": 25,
+      "device": "A",
+      "type": "ack",
+      "payload": {
+        "cycle": "a9",
+        "action": "ramp",
+        "key": "x1"
+      }
+    },
+    {
+      "receivedAt": 27,
+      "device": "B",
+      "type": "ack",
+      "payload": {
+        "cycle": "b2",
+        "action": "charge",
+        "key": "x2"
+      }
+    },
+    {
+      "receivedAt": 30,
+      "device": "D1",
+      "type": "power",
+      "payload": {
+        "from": 25,
+        "to": 30,
+        "valuesKw": {
+          "A": [
+            5,
+            7
+          ],
+          "B": [
+            0,
+            5
+          ],
+          "grid": [
+            1,
+            2
+          ],
+          "resistor": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "receivedAt": 34,
+      "device": "D1",
+      "type": "power",
+      "payload": {
+        "from": 30,
+        "to": 34,
+        "valuesKw": {
+          "A": [
+            7,
+            8
+          ],
+          "B": [
+            5,
+            6
+          ],
+          "grid": [
+            1,
+            2
+          ],
+          "resistor": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "receivedAt": 36,
+      "device": "B",
+      "type": "trip",
+      "payload": {
+        "cycle": "b2",
+        "readingAt": 35,
+        "reason": "limit"
+      }
+    },
+    {
+      "receivedAt": 37,
+      "device": "gateway",
+      "type": "disconnect",
+      "payload": {
+        "devices": [
+          "A",
+          "D1"
+        ]
+      }
+    },
+    {
+      "receivedAt": 40,
+      "device": "D1",
+      "type": "power",
+      "payload": {
+        "from": 34,
+        "to": 38,
+        "valuesKw": {
+          "A": [
+            5,
+            8
+          ],
+          "B": [
+            0,
+            5
+          ],
+          "grid": [
+            1,
+            2
+          ],
+          "resistor": [
+            3,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "receivedAt": 47,
+      "device": "A",
+      "type": "ack",
+      "payload": {
+        "cycle": "a9",
+        "action": "pause",
+        "key": "x3",
+        "readingAt": 43
+      }
+    },
+    {
+      "receivedAt": 54,
+      "device": "A",
+      "type": "mount",
+      "payload": {
+        "module": "M10",
+        "cycle": "a10",
+        "polarityOk": true
+      }
+    },
+    {
+      "receivedAt": 58,
+      "device": "A",
+      "type": "meter",
+      "payload": {
+        "cycle": "a9",
+        "from": 40,
+        "to": 42,
+        "joules": [
+          9600,
+          10200
+        ]
+      }
+    },
+    {
+      "receivedAt": 61,
+      "device": "D",
+      "type": "ready",
+      "payload": {
+        "cycle": "d1",
+        "atBus": "D2"
+      }
+    }
+  ]
+}

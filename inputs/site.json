@@ -1,0 +1,98 @@
+{
+  "buses": {
+    "D1": {
+      "gridSinkKw": 2,
+      "resistorKw": 5,
+      "resistorBurstKJ": 34,
+      "transferDelayS": [
+        2,
+        5
+      ]
+    },
+    "D2": {
+      "gridSinkKw": 8,
+      "resistorKw": 3,
+      "resistorBurstKJ": 24,
+      "transferDelayS": [
+        1,
+        3
+      ]
+    }
+  },
+  "slots": {
+    "A": {
+      "bus": "D1",
+      "maxDischargeKw": 9,
+      "stopDelayS": 6
+    },
+    "B": {
+      "bus": "D1",
+      "maxChargeKw": 7,
+      "stopDelayS": 3
+    },
+    "C": {
+      "bus": "D1",
+      "maxDischargeKw": 5,
+      "stopDelayS": 4
+    },
+    "D": {
+      "bus": "D2",
+      "maxDischargeKw": 8,
+      "stopDelayS": 4
+    }
+  },
+  "recipes": {
+    "L": {
+      "restS": 12,
+      "minChargeKw": 2,
+      "minContinuousS": 25,
+      "maxRampKwPerS": 2,
+      "minGradeKJ": 140,
+      "sampleGapS": 4
+    },
+    "R": {
+      "restS": 18,
+      "minChargeKw": 1,
+      "minContinuousS": 12,
+      "maxRampKwPerS": 1,
+      "minGradeKJ": 65,
+      "sampleGapS": 5
+    }
+  },
+  "modules": {
+    "M7": {
+      "recipe": "L"
+    },
+    "M8": {
+      "recipe": "R"
+    },
+    "M9": {
+      "recipe": "R"
+    },
+    "M10": {
+      "recipe": "L"
+    }
+  },
+  "testRequests": [
+    {
+      "module": "M7",
+      "slot": "A",
+      "by": 95
+    },
+    {
+      "module": "M8",
+      "slot": "B",
+      "by": 97
+    },
+    {
+      "module": "M9",
+      "slot": "C",
+      "by": 90
+    },
+    {
+      "module": "M10",
+      "slot": "D",
+      "by": 110
+    }
+  ]
+}
